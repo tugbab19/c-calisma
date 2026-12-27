@@ -1,13 +1,13 @@
-//hastanın grubunu nabzını ve sıcaklığını alarak 
-//hastanın durumunu gösteren hasta başı monitörü
-// Tuğba Begüm YILMAZ   2026711455
+//hastanÄ±n grubunu nabzÄ±nÄ± ve sÄ±caklÄ±ÄŸÄ±nÄ± alarak 
+//hastanÄ±n durumunu gÃ¶steren hasta baÅŸÄ± monitÃ¶rÃ¼
+
 #include <stdio.h>
 int main(void){
 	
 	int grup,nabiz,nalts,nusts,alarm=0;
 	float t;
 	
-printf("***HASTA BASİ MONITORU***\n\n");
+printf("***HASTA BASÄ° MONITORU***\n\n");
 printf("Bu program,hastanin nabzini ve vucut sicakligini\n ");
 printf("degerlendirerek alarm durumunu belirler\n\n");
 printf("Hasta gruplari:\n 1- Yenidogan (100-160 atim/dk)\n");
