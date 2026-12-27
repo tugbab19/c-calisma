@@ -1,8 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <assert.h>
-//tuðba begüm yýlmaz
-//2026711455 
+
 //kalp ve tansiiyon takibi yapan kod
 struct kalpverisi{
 	char ad[20],soyad[20];
