@@ -4,7 +4,7 @@
 
 //kalp ve tansiiyon takibi yapan kod
 struct kalpverisi{
-	char ad[20],soyad[20];
+	char ad[20],soyad[20]; //no add its name 
 	int nabiz;
 	float sistolik,diyastolik;
 };
